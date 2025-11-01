@@ -1,0 +1,106 @@
+{
+    "datasets": [
+        {
+            "name": "AI-MO/NuminaMath-CoT",
+            "local_path": "numina-math-cot",
+            "branch": "main",
+            "lfs": true,
+            "description": "Chain-of-thought mathematical reasoning dataset",
+            "category": "mathematics"
+        },
+        {
+            "name": "meta-math/MetaMathQA",
+            "local_path": "metamath-qa",
+            "branch": "main",
+            "lfs": true,
+            "description": "Meta-learning for mathematical problem solving",
+            "category": "mathematics"
+        },
+        {
+            "name": "TIGER-Lab/MathInstruct",
+            "local_path": "math-instruct",
+            "branch": "main",
+            "lfs": true,
+            "description": "Instruction-following mathematical tasks",
+            "category": "mathematics"
+        },
+        {
+            "name": "microsoft/orca-math-word-problems-200k",
+            "local_path": "orca-math-200k",
+            "branch": "main",
+            "lfs": true,
+            "description": "200K math word problems dataset",
+            "category": "mathematics"
+        },
+        {
+            "name": "m-a-p/CodeFeedback-Filtered-Instruction",
+            "local_path": "code-feedback-filtered",
+            "branch": "main",
+            "lfs": true,
+            "description": "High-quality code instruction data",
+            "category": "coding"
+        },
+        {
+            "name": "Vezora/Tested-143k-Python-Alpaca",
+            "local_path": "python-alpaca-143k",
+            "branch": "main",
+            "lfs": true,
+            "description": "Tested Python programming tasks",
+            "category": "coding"
+        },
+        {
+            "name": "gretelai/synthetic_text_to_sql",
+            "local_path": "synthetic-text-to-sql",
+            "branch": "main",
+            "lfs": true,
+            "description": "SQL generation from natural language",
+            "category": "coding"
+        },
+        {
+            "name": "bigcode/the-stack",
+            "local_path": "the-stack",
+            "branch": "main",
+            "lfs": true,
+            "description": "6TB of permissively licensed source code",
+            "category": "coding"
+        },
+        {
+            "name": "gsm8k",
+            "local_path": "gsm8k",
+            "branch": "main",
+            "lfs": true,
+            "description": "Grade school math word problems",
+            "category": "mathematics"
+        },
+        {
+            "name": "sciq",
+            "local_path": "sciq",
+            "branch": "main",
+            "lfs": true,
+            "description": "Science question answering",
+            "category": "science"
+        },
+        {
+            "name": "ai2_arc",
+            "local_path": "arc-physics",
+            "branch": "main",
+            "lfs": true,
+            "description": "Physics reasoning challenges",
+            "category": "physics"
+        },
+        {
+            "name": "rdkit/moleculenet",
+            "local_path": "moleculenet",
+            "branch": "main",
+            "lfs": true,
+            "description": "Molecular property prediction",
+            "category": "chemistry"
+        }
+    ],
+    "base_directory": "./datasets",
+    "backup_directory": "./backups",
+    "default_branch": "main",
+    "retention_days": 30,
+    "created_date": "2025-11-01",
+    "version": "1.0.0"
+}
